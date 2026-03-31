@@ -10,6 +10,16 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@elysiajs/cors": "^1.4.1",
+    "@fastify/cors": "^11.2.0",
+    "@prisma/client": "6",
+    "@sinclair/typebox": "^0.34.49",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "elysia": "^1.4.28",
+    "express": "^5.2.1",
+    "fastify": "^5.8.4",
+    "prisma": "6",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-router-dom": "^7.13.1"
@@ -20,6 +30,9 @@
     "@rolldown/plugin-babel": "^0.2.1",
     "@tailwindcss/postcss": "^4.2.2",
     "@types/babel__core": "^7.20.5",
+    "@types/body-parser": "^1.19.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^24.12.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
